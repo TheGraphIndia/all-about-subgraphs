@@ -50,3 +50,4 @@ A subgraph extracts data from a blockchain, processing it and storing it so that
 > Subgraphs code examples
 
 - [Audius Subgraph](https://github.com/AudiusProject/audius-subgraph)
+- [Biribi Subgraph](https://github.com/BiribiNet/subgraph) - Indexes shared roulette rounds, individual bet placements and per-asset vault activity on Arbitrum One.
